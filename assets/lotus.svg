@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 64" stroke="#A57936" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<defs>
+ <g id="half">
+  <path stroke-width="1.55" d="M59 53C44 44 31 48 24 18c10 1 18 4 24 11M59 53C41 40 40 30 43 12c5 4 9 8 11.3 12M59 53C43 59 24 47 13 34c9-1 15 0 21 4M59 53C38 49 37 59 20 52"/>
+  <path d="M59 53C45 41 39 44 31 28M48 37c-1-6-1-9-1-14M42 49c-6-1-13-6-16-9M52 55l-10 2M27 17l4-6 5 8M15 34 8 29l9-1M40 20l-4-7 5 3M34 27l6 6"/>
+  <circle cx="19" cy="23" r="1.2" fill="#A57936"/>
+  <circle cx="12" cy="47" r="1.45" fill="#A57936"/>
+  <circle cx="4.7" cy="41" r=".8" fill="#A57936"/>
+ </g>
+</defs>
+<use href="#half"/><use href="#half" transform="translate(118) scale(-1,1)"/>
+<path stroke-width="1.65" d="M59 53C44 35 50 24 59 10 68 24 74 35 59 53Z"/>
+<path d="M59 49C54 40 54 31 59 24 64 31 64 40 59 49Z"/>
+<path fill="#A57936" d="m59 1 1.4 3-1.4 3-1.4-3zM55 57l4 1 4-1-4 5z"/>
+</svg>
